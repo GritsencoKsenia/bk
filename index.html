@@ -1,37 +1,87 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🌸 BURN BOOK</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Землеустройство — Профессиональные геодезические и кадастровые услуги</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-   
-    <!-- Основной контент -->
+  <header>
     <div class="container">
-        <h1>🌸 BURN BOOK</h1>
-
-        <div class="input-group">
-            <input type="text" id="noteInput" placeholder="Напиши свою мечту..." autocomplete="off">
-            <button id="addBtn">➕ Добавить</button>
-        </div>
-
-        <div class="controls">
-            <button id="exportBtn">💾 Экспорт в notes.json</button>
-            <button id="importBtn">📂 Импорт из файла</button>
-            <input type="file" id="fileInput" accept=".json" style="display: none;">
-        </div>
-
-        <ul id="notesList"></ul>
-
-        <p class="info">
-            💖 Все ваши заметки хранятся только в браузере.<br>
-            Нажмите «Экспорт», чтобы сохранить их как файл <code>notes.json</code>.<br>
-            Перенесите его на другой компьютер — и восстановите всё снова!
-        </p>
+      <h1>Землеустройство<span>.</span></h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#about">О компании</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
     </div>
+  </header>
 
-    <script src="script.js"></script>
+  <section id="home" class="hero">
+    <div class="container">
+      <h2>Профессиональное землеустройство и кадастровые работы</h2>
+      <p>Точность, надёжность и соблюдение сроков — наш приоритет с 2005 года.</p>
+      <a href="#contact" class="btn">Связаться с нами</a>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2>Наши услуги</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Межевание земельных участков</h3>
+          <p>Установление границ, согласование с соседями, постановка на кадастровый учёт.</p>
+        </div>
+        <div class="service-card">
+          <h3>Топографическая съёмка</h3>
+          <p>Создание планов местности для проектирования и строительства.</p>
+        </div>
+        <div class="service-card">
+          <h3>Кадастровый учёт и регистрация</h3>
+          <p>Подготовка документов для Росреестра, получение выписок ЕГРН.</p>
+        </div>
+        <div class="service-card">
+          <h3>Землеустроительные проекты</h3>
+          <p>Разработка проектов раздела, объединения, перераспределения участков.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section bg-light">
+    <div class="container">
+      <h2>О компании</h2>
+      <p>Наша компания работает на рынке землеустроительных услуг более 18 лет. Мы имеем лицензию на геодезические и картографические работы, а также сотрудничаем с кадастровыми инженерами, аккредитованными в Росреестре.</p>
+      <p>Наши клиенты — частные лица, строительные компании, муниципальные учреждения и агрохолдинги.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Контакты</h2>
+      <div class="contact-info">
+        <p>📞 +7 (495) 123-45-67</p>
+        <p>✉️ info@zemleustroystvo.ru</p>
+        <p>📍 г. Москва, ул. Геодезическая, д. 10</p>
+      </div>
+      <form class="contact-form">
+        <input type="text" placeholder="Ваше имя" required />
+        <input type="tel" placeholder="Телефон" required />
+        <textarea placeholder="Сообщение (например, кадастровый номер участка)"></textarea>
+        <button type="submit" class="btn">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Землеустройство. Все права защищены.</p>
+    </div>
+  </footer>
 </body>
 </html>
